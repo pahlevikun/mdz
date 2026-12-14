@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" width="520" height="240" role="img" aria-label="mdz icon wordmark wide">
+  <defs><style>.rule{transform:scaleX(0);transform-origin:left;animation:r 6s ease-in-out infinite}@keyframes r{0%{transform:scaleX(0)}18%,88%{transform:scaleX(1)}100%{transform:scaleX(1)}}.word{opacity:0;transform:translateX(-14px);animation:w 6s ease-in-out infinite}@keyframes w{0%,12%{opacity:0;transform:translateX(-14px)}24%,88%{opacity:1;transform:none}100%{opacity:0;transform:none}}.tag{opacity:0;animation:t 6s ease-in-out infinite}@keyframes t{0%,30%{opacity:0}42%,88%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;transform:none!important}}</style></defs>
+  <rect width="520" height="240" fill="#14110d"/>
+  <rect class="rule" x="60" y="52" width="400" height="8" rx="4" fill="#4A7FD4"/>
+  <text class="word" x="260" y="140" text-anchor="middle" font-family="system-ui,sans-serif" font-size="44" font-weight="650" fill="#e9e1ce">mdz</text>
+  <text class="tag" x="260" y="178" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" fill="#B2A994">A page becomes Markdown.</text>
+</svg>

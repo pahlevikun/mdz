@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 904 256" width="904" height="256" role="img" aria-label="mdz icon banner">
+  <defs><style>.draw{stroke-dasharray:var(--l);stroke-dashoffset:var(--l);animation:draw 6s cubic-bezier(.22,1,.36,1) infinite}.draw.d2{animation-delay:.25s}.draw.d3{animation-delay:.5s}.draw.d4{animation-delay:.75s}.pop{transform-box:fill-box;transform-origin:center;animation:pop 6s cubic-bezier(.34,1.56,.64,1) infinite}.pop.d2{animation-delay:.25s}.pop.d3{animation-delay:.5s}.pop.d4{animation-delay:.75s}@keyframes draw{0%{stroke-dashoffset:var(--l);opacity:1}40%{stroke-dashoffset:0}88%{stroke-dashoffset:0;opacity:1}96%{stroke-dashoffset:0;opacity:0}100%{stroke-dashoffset:var(--l);opacity:0}}@keyframes pop{0%,32%{transform:scale(0);opacity:0}48%{transform:scale(1.12);opacity:1}56%{transform:scale(1)}88%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:0}}.word{opacity:0;transform:translateX(-14px);animation:w 6s ease-in-out infinite}@keyframes w{0%,12%{opacity:0;transform:translateX(-14px)}24%,88%{opacity:1;transform:none}100%{opacity:0;transform:none}}.tag{opacity:0;animation:t 6s ease-in-out infinite}@keyframes t{0%,30%{opacity:0}42%,88%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;transform:none!important}}</style></defs>
+  <rect width="904" height="256" fill="#f0e7d6"/>
+  <g transform="translate(40 40) scale(0.34375)"><rect x="24" y="24" width="464" height="464" rx="104" fill="#fbf4e6" stroke="#c9bfa6" stroke-width="6"/>
+  <g transform="translate(106 106) scale(0.586)">
+    <defs><linearGradient id="sqg4A7FD4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dfe9f9"/><stop offset="1" stop-color="#aeb7c6"/></linearGradient></defs>
+    <path class="pop" d="M150 0H384L512 128V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqg4A7FD4)"/>
+    <path class="pop d2" d="M384 0L512 128H384Z" fill="#d15a3e"/>
+    <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
+    <g fill="none" stroke="#4A7FD4" stroke-width="34" stroke-linecap="round">
+      <path class="draw d3" d="M235 196 V372" style="--l:180"/>
+      <path class="draw d3" d="M303 196 V372" style="--l:180"/>
+      <path class="draw d4" d="M168 253 H338" style="--l:175"/>
+      <path class="draw d4" d="M168 315 H338" style="--l:175"/>
+    </g>
+    </g>
+  </g></g>
+  <text class="word" x="268" y="140" font-family="system-ui,sans-serif" font-size="56" font-weight="650" fill="#1a1610" letter-spacing="0.5">mdz</text>
+  <text class="tag" x="268" y="178" font-family="system-ui,sans-serif" font-size="19" fill="#7a6d57">A page becomes Markdown.</text>
+</svg>
