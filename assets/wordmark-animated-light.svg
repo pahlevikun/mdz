@@ -2,11 +2,11 @@
   <defs><style>.draw{stroke-dasharray:var(--l);stroke-dashoffset:var(--l);animation:draw 6s cubic-bezier(.22,1,.36,1) infinite}.draw.d2{animation-delay:.25s}.draw.d3{animation-delay:.5s}.draw.d4{animation-delay:.75s}.pop{transform-box:fill-box;transform-origin:center;animation:pop 6s cubic-bezier(.34,1.56,.64,1) infinite}.pop.d2{animation-delay:.25s}.pop.d3{animation-delay:.5s}.pop.d4{animation-delay:.75s}@keyframes draw{0%{stroke-dashoffset:var(--l);opacity:1}40%{stroke-dashoffset:0}88%{stroke-dashoffset:0;opacity:1}96%{stroke-dashoffset:0;opacity:0}100%{stroke-dashoffset:var(--l);opacity:0}}@keyframes pop{0%,32%{transform:scale(0);opacity:0}48%{transform:scale(1.12);opacity:1}56%{transform:scale(1)}88%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:0}}.word{opacity:0;transform:translateX(-14px);animation:w 6s ease-in-out infinite}@keyframes w{0%,12%{opacity:0;transform:translateX(-14px)}24%,88%{opacity:1;transform:none}100%{opacity:0;transform:none}}.tag{opacity:0;animation:t 6s ease-in-out infinite}@keyframes t{0%,30%{opacity:0}42%,88%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;transform:none!important}}</style></defs>
   <rect width="520" height="240" fill="#f0e7d6"/>
   <g transform="translate(36 52) scale(0.265)">  <g transform="translate(106 106) scale(0.586)">
-    <defs><linearGradient id="sqg4A7FD4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dfe9f9"/><stop offset="1" stop-color="#aeb7c6"/></linearGradient></defs>
+    <defs><linearGradient id="sqg4A7FD4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9f3ff"/><stop offset="1" stop-color="#a7c0cd"/></linearGradient></defs>
     <path class="pop" d="M150 0H400L512 112V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqg4A7FD4)"/>
     <path class="pop d2" d="M400 0L512 112H400Z" fill="#d15a3e"/>
     <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
-    <g fill="none" stroke="#4A7FD4" stroke-width="34" stroke-linecap="round">
+    <g fill="none" stroke="#22b4fc" stroke-width="34" stroke-linecap="round">
       <path class="draw d3" d="M235 196 V372" style="--l:180"/>
       <path class="draw d3" d="M303 196 V372" style="--l:180"/>
       <path class="draw d4" d="M168 253 H338" style="--l:175"/>
@@ -16,5 +16,5 @@
   </g></g>
   <text class="word" x="168" y="112" font-family="system-ui,sans-serif" font-size="40" font-weight="650" fill="#1a1610">mdz</text>
   <text class="tag" x="168" y="150" font-family="system-ui,sans-serif" font-size="15" fill="#7a6d57">A page becomes Markdown.</text>
-  <rect class="rule" x="168" y="170" width="110" height="5" rx="2.5" fill="#d9e5f8"/>
+  <rect class="rule" x="168" y="170" width="110" height="5" rx="2.5" fill="#d2f0ff"/>
 </svg>
