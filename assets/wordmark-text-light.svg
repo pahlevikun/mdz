@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="mdz icon wordmark text">
   <rect width="512" height="512" fill="#f0e7d6"/>
-  <rect class="rule" x="181" y="118" width="150" height="8" rx="4" fill="#d9e5f8"/>
+  <rect class="rule" x="181" y="118" width="150" height="8" rx="4" fill="#d2f0ff"/>
   <text class="word" x="256" y="284" text-anchor="middle" font-family="system-ui,sans-serif" font-size="52" font-weight="650" fill="#1a1610">mdz</text>
   <text class="tag" x="256" y="328" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" fill="#7a6d57">A page becomes Markdown.</text>
 </svg>

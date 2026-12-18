@@ -3,11 +3,11 @@
   <text x="80" y="130" font-family="system-ui,sans-serif" font-size="42" font-weight="700" fill="#14110d">What it does</text>
   <g transform="translate(240 240) scale(1.15)"><rect x="24" y="24" width="464" height="464" rx="104" fill="#fbf4e6" stroke="#c9bfa6" stroke-width="6"/>
   <g transform="translate(106 106) scale(0.586)">
-    <defs><linearGradient id="sqg4A7FD4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dfe9f9"/><stop offset="1" stop-color="#aeb7c6"/></linearGradient></defs>
+    <defs><linearGradient id="sqg4A7FD4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9f3ff"/><stop offset="1" stop-color="#a7c0cd"/></linearGradient></defs>
     <path class="pop" d="M150 0H400L512 112V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqg4A7FD4)"/>
     <path class="pop d2" d="M400 0L512 112H400Z" fill="#d15a3e"/>
     <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
-    <g fill="none" stroke="#4A7FD4" stroke-width="34" stroke-linecap="round">
+    <g fill="none" stroke="#22b4fc" stroke-width="34" stroke-linecap="round">
       <path class="draw d3" d="M235 196 V372" style="--l:180"/>
       <path class="draw d3" d="M303 196 V372" style="--l:180"/>
       <path class="draw d4" d="M168 253 H338" style="--l:175"/>
@@ -17,6 +17,6 @@
   </g></g>
   <text x="80" y="912" font-family="system-ui,sans-serif" font-size="52" font-weight="650" fill="#14110d">mdz</text>
   <text x="80" y="966" font-family="system-ui,sans-serif" font-size="26" fill="#7a6d57">A page becomes Markdown.</text>
-  <rect x="80" y="1000" width="180" height="8" rx="4" fill="#4A7FD4"/>
+  <rect x="80" y="1000" width="180" height="8" rx="4" fill="#22b4fc"/>
   <text x="880" y="1024" font-family="ui-monospace,Menlo,monospace" font-size="20" fill="#a99b83" text-anchor="end">levidev.studio</text>
 </svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="mdz icon wordmark text">
   <defs><style>.rule{transform:scaleX(0);transform-origin:left;animation:r 6s ease-in-out infinite}@keyframes r{0%{transform:scaleX(0)}18%,88%{transform:scaleX(1)}100%{transform:scaleX(1)}}.word{opacity:0;transform:translateX(-14px);animation:w 6s ease-in-out infinite}@keyframes w{0%,12%{opacity:0;transform:translateX(-14px)}24%,88%{opacity:1;transform:none}100%{opacity:0;transform:none}}.tag{opacity:0;animation:t 6s ease-in-out infinite}@keyframes t{0%,30%{opacity:0}42%,88%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;transform:none!important}}</style></defs>
   <rect width="512" height="512" fill="#f0e7d6"/>
-  <rect class="rule" x="181" y="118" width="150" height="8" rx="4" fill="#d9e5f8"/>
+  <rect class="rule" x="181" y="118" width="150" height="8" rx="4" fill="#d2f0ff"/>
   <text class="word" x="256" y="284" text-anchor="middle" font-family="system-ui,sans-serif" font-size="52" font-weight="650" fill="#1a1610">mdz</text>
   <text class="tag" x="256" y="328" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" fill="#7a6d57">A page becomes Markdown.</text>
 </svg>
