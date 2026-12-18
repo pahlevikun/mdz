@@ -4,8 +4,8 @@
   <g transform="translate(96 40) scale(0.625)"><rect x="24" y="24" width="464" height="464" rx="104" fill="#fbf4e6" stroke="#c9bfa6" stroke-width="6"/>
   <g transform="translate(106 106) scale(0.586)">
     <defs><linearGradient id="sqg4A7FD4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dfe9f9"/><stop offset="1" stop-color="#aeb7c6"/></linearGradient></defs>
-    <path class="pop" d="M150 0H384L512 128V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqg4A7FD4)"/>
-    <path class="pop d2" d="M384 0L512 128H384Z" fill="#d15a3e"/>
+    <path class="pop" d="M150 0H400L512 112V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqg4A7FD4)"/>
+    <path class="pop d2" d="M400 0L512 112H400Z" fill="#d15a3e"/>
     <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
     <g fill="none" stroke="#4A7FD4" stroke-width="34" stroke-linecap="round">
       <path class="draw d3" d="M235 196 V372" style="--l:180"/>

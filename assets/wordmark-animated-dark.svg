@@ -3,8 +3,8 @@
   <rect width="520" height="240" fill="#14110d"/>
   <g transform="translate(36 52) scale(0.265)">  <g transform="translate(106 106) scale(0.586)">
     <defs><linearGradient id="sqg4A7FD4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6793db"/><stop offset="1" stop-color="#3b66aa"/></linearGradient></defs>
-    <path class="pop" d="M150 0H384L512 128V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqg4A7FD4)"/>
-    <path class="pop d2" d="M384 0L512 128H384Z" fill="#f27b5c"/>
+    <path class="pop" d="M150 0H400L512 112V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqg4A7FD4)"/>
+    <path class="pop d2" d="M400 0L512 112H400Z" fill="#f27b5c"/>
     <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
     <g fill="none" stroke="#ffffff" stroke-width="34" stroke-linecap="round">
       <path class="draw d3" d="M235 196 V372" style="--l:180"/>
