@@ -1,18 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="mdz icon">
-  <defs><style>.draw{stroke-dasharray:var(--l);stroke-dashoffset:var(--l);animation:draw 4.6s cubic-bezier(.22,1,.36,1) infinite}.draw.d2{animation-delay:.25s}.draw.d3{animation-delay:.5s}.draw.d4{animation-delay:.75s}.pop{transform-box:fill-box;transform-origin:center;animation:pop 4.6s cubic-bezier(.34,1.56,.64,1) infinite}.pop.d2{animation-delay:.25s}.pop.d3{animation-delay:.5s}.pop.d4{animation-delay:.75s}@keyframes draw{0%{stroke-dashoffset:var(--l);opacity:1}40%{stroke-dashoffset:0}88%{stroke-dashoffset:0;opacity:1}96%{stroke-dashoffset:0;opacity:0}100%{stroke-dashoffset:var(--l);opacity:0}}@keyframes pop{0%,32%{transform:scale(0);opacity:0}48%{transform:scale(1.12);opacity:1}56%{transform:scale(1)}88%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;transform:none!important}}</style></defs>
-  <rect width="512" height="512" fill="#f0e7d6"/>
-  <rect x="24" y="24" width="464" height="464" rx="104" fill="#fbf4e6" stroke="#c9bfa6" stroke-width="6"/>
-  <g transform="translate(106 106) scale(0.586)">
-    <defs><linearGradient id="sqg4A7FD4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9f3ff"/><stop offset="1" stop-color="#a7c0cd"/></linearGradient></defs>
-    <path class="pop" d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqg4A7FD4)"/>
-    <clipPath id="plateclip826804"><path d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z"/></clipPath><g clip-path="url(#plateclip826804)"><rect class="pop d2" x="-50" y="-36" width="100" height="72" rx="20" fill="#d15a3e" transform="translate(456 56) rotate(-45)"/></g>
-    <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
-    <g fill="none" stroke="#22b4fc" stroke-width="34" stroke-linecap="round">
-      <path class="draw d3" d="M235 196 V372" style="--l:180"/>
-      <path class="draw d3" d="M303 196 V372" style="--l:180"/>
-      <path class="draw d4" d="M168 253 H338" style="--l:175"/>
-      <path class="draw d4" d="M168 315 H338" style="--l:175"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="mdz icon, animated">
+<defs><style>
+.plate{transform-origin:256px 256px;animation:plate 5.2s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes plate{0%{transform:scale(.93);opacity:0}8%{transform:scale(1);opacity:1}92%{transform:scale(1);opacity:1}100%{transform:scale(.93);opacity:0}}
+.gate{animation:gate 5.2s ease-in-out infinite}
+@keyframes gate{0%,10%{opacity:0}16%{opacity:1}84%{opacity:1}90%,100%{opacity:0}}
+
+.z0{stroke-dasharray:220 230;animation:z0 5.2s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes z0{0%,16%{stroke-dashoffset:225}30%,86%{stroke-dashoffset:0}95%,100%{stroke-dashoffset:225}}
+.z1{stroke-dasharray:220 230;animation:z1 5.2s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes z1{0%,26%{stroke-dashoffset:225}40%,86%{stroke-dashoffset:0}95%,100%{stroke-dashoffset:225}}
+.z2{stroke-dasharray:220 230;animation:z2 5.2s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes z2{0%,36%{stroke-dashoffset:225}50%,86%{stroke-dashoffset:0}95%,100%{stroke-dashoffset:225}}
+.z3{stroke-dasharray:220 230;animation:z3 5.2s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes z3{0%,46%{stroke-dashoffset:225}60%,86%{stroke-dashoffset:0}95%,100%{stroke-dashoffset:225}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;transform:none!important}}
+</style>
+<linearGradient id="plate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#67CBFD"/><stop offset="1" stop-color="#1E739E"/></linearGradient></defs>
+<g class="plate"><path d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#plate)"/></g>
+<g class="gate"><g transform="translate(-51.1 -90.6) scale(1.216)">
+<g transform="translate(256 272) scale(1.12) translate(-256 -272)">
+    <g fill="none" stroke="#ffffff" stroke-width="34" stroke-linecap="round">
+      <path class="z0" d="M235 196 V372" />
+      <path class="z1" d="M303 196 V372" />
+      <path class="z2" d="M168 253 H338" />
+      <path class="z3" d="M168 315 H338" />
     </g>
     </g>
-  </g>
+</g></g>
 </svg>

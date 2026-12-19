@@ -5,8 +5,7 @@
   <g transform="translate(106 106) scale(0.586)">
     <defs><linearGradient id="sqg4A7FD4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9f3ff"/><stop offset="1" stop-color="#a7c0cd"/></linearGradient></defs>
     <path class="pop" d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqg4A7FD4)"/>
-    <clipPath id="plateclip764341"><path d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z"/></clipPath><g clip-path="url(#plateclip764341)"><rect class="pop d2" x="-50" y="-36" width="100" height="72" rx="20" fill="#d15a3e" transform="translate(456 56) rotate(-45)"/></g>
-    <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
+        <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
     <g fill="none" stroke="#22b4fc" stroke-width="34" stroke-linecap="round">
       <path class="draw d3" d="M235 196 V372" style="--l:180"/>
       <path class="draw d3" d="M303 196 V372" style="--l:180"/>
