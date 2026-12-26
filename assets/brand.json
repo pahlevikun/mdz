@@ -1,0 +1,23 @@
+{
+  "product": "mdz",
+  "id": "mdz",
+  "selection": "A",
+  "tagline": "Web pages to Markdown",
+  "workflow": [
+    "Fetch",
+    "Extract",
+    "Save"
+  ],
+  "colors": [
+    "#65ccfa",
+    "#1674bc",
+    "#123658",
+    "#edf8f9"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "darkIconColors": [
+    "#263e57",
+    "#142537"
+  ]
+}
